@@ -1,0 +1,6 @@
+{
+  "name": "QUBITECH",
+  "description": "High-quality electric products with real-time inventory tracking, based in Kurigram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
